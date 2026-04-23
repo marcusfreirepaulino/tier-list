@@ -1,0 +1,7 @@
+const DEFAULT_SESSION_EXPIRES_AT = 24 * 60 * 60 * 1000; // 1 day
+
+const CONSTANTS = {
+  DEFAULT_SESSION_EXPIRES_AT,
+};
+
+export default CONSTANTS;
